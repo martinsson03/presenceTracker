@@ -1,0 +1,32 @@
+# KiCad backups and autosaves
+*-backups/
+_autosave-*
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+.history
+
+# Lock files (created while a file is open)
+*.lck
+~*.lck
+
+# Caches
+fp-info-cache
+*.kicad_prl
+
+# Old KiCad (5 and earlier) leftovers
+*.sch-bak
+*-cache.lib
+*.net
+
+# Fabrication outputs (regenerate from the design)
+gerbers/
+fab/
+production/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
