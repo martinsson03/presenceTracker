@@ -76,28 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|111745000|44450000|abc706d1-4b4b-4866-b2dc-7c40dcb1d7d9|737cb4ce-5ddf-4057-97d3-973ab0c82a81",
-          ""
-        ],
-        [
-          "hole_clearance|111745000|44450000|f3405779-d7d7-4f80-ad5f-ae48d51bf138|737cb4ce-5ddf-4057-97d3-973ab0c82a81",
-          ""
-        ],
-        [
-          "hole_clearance|111745000|50550000|3fbedddf-e783-4995-a77d-9e2397225e7d|b3be2b10-d70a-449f-ab67-0ee8bace74e4",
-          ""
-        ],
-        [
-          "hole_clearance|111745000|50550000|6ccc7062-618e-411b-8e0e-806834631b54|b3be2b10-d70a-449f-ab67-0ee8bace74e4",
-          ""
-        ],
-        [
-          "starved_thermal|107000000|47450000|2bbd501d-b04d-40a5-b7c1-9ef5634d6443|d9af613b-ade1-4213-a565-97c9acea6ddc|F.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -556,7 +535,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.0,
+        "track_width": 0.8,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4
